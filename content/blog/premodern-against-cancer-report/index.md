@@ -22,7 +22,7 @@ params:
 
 On Sunday, November 29th, I won Premodern Against Cancer in Turin with hFEB, finishing the day with a perfect 10-0 record. This is the story of the tournament, game by game.
 
-<img src="trophy.jpg" alt="Me with the trophy" style="width: 60%; display: block; margin: 0 auto;">
+<img src="trophy.jpg" alt="Me with the trophy" style="width: 75%; display: block; margin: 0 auto;">
 
 ## The Event
 
