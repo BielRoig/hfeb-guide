@@ -1,8 +1,8 @@
 ---
 title: "Premodern Against Cancer: 10-0 with hFEB"
 slug: "premodern-against-cancer-report"
-description: "Tournament report by Edoardo Pezzetti"
-summary: "Tournament report by Edoardo Pezzetti"
+description: "Tournament report by MoxlessGuy"
+summary: "Tournament report by MoxlessGuy"
 date: 2026-12-02T00:00:00+00:00
 lastmod: 2026-12-02T00:00:00+00:00
 draft: false
@@ -30,19 +30,11 @@ Premodern Against Cancer is a charity tournament organized by Gabriele Squaratti
 
 Almost all of the money raised went to LILT, the Italian League for the Fight Against Cancer (Milan–Monza Brianza branch).
 
-You can also contribute and donate on their website here, if you wish:
-👉🏻[LILT MILANO MONZA DONATIONS](https://donazioni.legatumori.mi.it/)👈🏻
+You can also contribute and donate on their website here, if you wish: [LILT DONATIONS](https://donazioni.legatumori.mi.it/)
 
 ![From left: Gabriele, Mitja and Samuele, next to the prize table](organizers.jpg)
 
-Every single prize was memorabilia donated by the community, from people who came to play or who simply wanted to contribute:
-
-- alters made by players and friends;
-- a booster box;
-- framed displays of iconic Magic cards;
-- playmats, deck boxes and card storage boxes;
-- binders, some of them hand-painted by Gabriele himself;
-- T-shirts and even underwear drawn by Dany Orizio.
+Every single prize was memorabilia donated by the community, from people who came to play or who simply wanted to contribute: alters made by players and friends; framed displays of iconic Magic cards; playmats, deck boxes and card storage boxes; binders, some of them hand-painted by Gabriele himself; T-shirts and even underwear drawn by Dany Orizio.
 
 There was a bit of everything. With an organization like this, the day was off to a great start.
 
@@ -164,7 +156,7 @@ With this slightly weird win, like many others that day, I finish the Swiss 7-0,
 
 ## Intermission
 
-Before the top 8, more prizes were handed out. The top 32 got the Portal Plains I stamped with the Premodern and Friends icon: unfortunately they came out a bit rough, but I'll get better. Then there was a raffle with more memorabilia: Magic almanacs, playmats, altered deck boxes, hand-drawn card boxes, stickers, framed displays, basic lands with art made specifically for this event, altered cards and cards donated by the community, even an Urza's Destiny booster.
+Before the top 8, more prizes were handed out. The top 32 got the Portal Plains I stamped with the Premodern and Friends icon: unfortunately they came out a bit rough, but I'll get better. Then there was a raffle with more memorabilia: Magic almanacs, playmats, altered deck boxes, basic lands with art made specifically for this event, even an Urza's Destiny booster.
 
 This added to the raffle held during the Swiss rounds: Grinch Christmas stockings with about 15 random cards inside to open like a booster. You could find a foil Accumulated Knowledge, Euro Lands, nice cards and cards in exotic languages. I opened five or six French cards I didn't even recognize.
 
