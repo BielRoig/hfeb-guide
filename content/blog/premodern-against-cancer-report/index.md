@@ -19,6 +19,12 @@ params:
     canonical: ""
     robots: ""
 ---
+<style>
+  figure { text-align: center; }
+  figure img { display: block; margin-left: auto; margin-right: auto; }
+</style>
+
+Il resto del file resta com'è.
 
 On Sunday, November 29th, I won Premodern Against Cancer in Turin with hFEB, finishing the day with a perfect 10-0 record. This is the story of the tournament, game by game.
 
